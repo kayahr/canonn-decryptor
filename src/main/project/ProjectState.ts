@@ -25,7 +25,7 @@ export abstract class ProjectState<T extends Project> {
     /**
      * Creates a new state object holding the specified initial project.
      *
-     * @param project  The initial project to put into the state.
+     * @param project - The initial project to put into the state.
      */
     protected constructor(project: T) {
         this.project = project;
@@ -44,7 +44,7 @@ export abstract class ProjectState<T extends Project> {
     /**
      * Replaces the project within this state with the given one.
      *
-     * @param project  The new project to set.
+     * @param project - The new project to set.
      */
     public setProject(project: T): void {
         this.project.onChanged.disconnect(this.emitOnChanged, this);

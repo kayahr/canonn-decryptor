@@ -31,7 +31,7 @@ export interface ProjectStatic<T extends Project> extends SerializableStatic<T> 
     /**
      * Deserializes the object by using the specified JSON data.
      *
-     * @param json  The serialized JSON data.
+     * @param json - The serialized JSON data.
      * @returns The deserialized object.
      */
     isProjectJSON(json: unknown): json is ProjectJSON;
@@ -87,7 +87,7 @@ export abstract class Project implements Serializable<ProjectJSON> {
     /**
      * Marks the project as saved (or resets this state if false is specified as parameter.
      *
-     * @param saved  Optionally set this parameter to false to mark the project as unsaved.
+     * @param saved - Optionally set this parameter to false to mark the project as unsaved.
      */
     public markAsSaved(saved = true): void {
         this.saved = saved;
@@ -96,7 +96,7 @@ export abstract class Project implements Serializable<ProjectJSON> {
     /**
      * Sets the project name.
      *
-     * @param name  The project name to set.
+     * @param name - The project name to set.
      */
     public setName(name: string): void {
         name = name.trim();

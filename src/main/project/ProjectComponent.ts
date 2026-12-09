@@ -101,7 +101,7 @@ export abstract class ProjectComponent<T extends Project> {
     /**
      * Sets the project name.
      *
-     * @param value  The project name to set.
+     * @param value - The project name to set.
      */
     public set projectName(value: StringValue) {
         this.getProject().setName(value.valueOf());

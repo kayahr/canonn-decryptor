@@ -37,7 +37,7 @@ export class BooleanOptionComponent extends OptionComponent<BooleanOption> {
     /**
      * Sets the option value.
      *
-     * @param value  The new option value to set.
+     * @param value - The new option value to set.
      */
     public set value(value: boolean) {
         this.option.setValue(this.converter, value);

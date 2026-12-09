@@ -18,7 +18,7 @@ export interface DecryptorProjectJSON extends ProjectJSON {
 /**
  * Checks if given JSON is a serialized decryptor project.
  *
- * @param json  The JSON to check.
+ * @param json - The JSON to check.
  * @returns True if JSON is a serialized decryptor project, false if not.
  */
 export function isDecryptorProjectJSON(json: unknown): json is DecryptorProjectJSON {
@@ -49,7 +49,7 @@ export class DecryptorProject extends Project implements Serializable<DecryptorP
     /**
      * Checks if the given JSON describes a decryptor project.
      *
-     * @param json  The JSON to check.
+     * @param json - The JSON to check.
      * @returns True if JSON is a serialized decryptor project, false if not.
      */
     public static isProjectJSON(json: unknown): json is DecryptorProjectJSON {
@@ -72,7 +72,7 @@ export class DecryptorProject extends Project implements Serializable<DecryptorP
     /**
      * Adds a new input.
      *
-     * @param input  The input add. A new empty input is generated when not specified.
+     * @param input - The input add. A new empty input is generated when not specified.
      */
     public addInput(input: DecryptorInput = new DecryptorInput()): void {
         this.inputs.push(input);
@@ -83,7 +83,7 @@ export class DecryptorProject extends Project implements Serializable<DecryptorP
     /**
      * Adds the given inputs.
      *
-     * @param inputs  The inputs to add.
+     * @param inputs - The inputs to add.
      */
     public addInputs(inputs: DecryptorInput[]): void {
         for (const input of inputs) {
@@ -94,7 +94,7 @@ export class DecryptorProject extends Project implements Serializable<DecryptorP
     /**
      * Removes the given input.
      *
-     * @param input  The input to remove.
+     * @param input - The input to remove.
      * @throws IllegalArgumentError  When input was not found.
      */
     public removeInput(input: DecryptorInput): void {

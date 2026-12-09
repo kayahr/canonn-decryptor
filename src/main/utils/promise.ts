@@ -31,7 +31,7 @@ export function cancelable<T>(promiseOrAsync: (() => Promise<T>) | Promise<T>, o
     const promise = promiseOrAsync instanceof Promise ? promiseOrAsync : promiseOrAsync();
     let cancel: ((reason: string) => Promise<void>) | null = null;
     const cancelable: Cancelable<T> = new Promise((resolve, reject) => {
-        cancel = (reason = "") => {
+        cancel = async (reason = "") => {
             try {
                 if (onCancel != null) {
                     onCancel(new CanceledError(reason));
@@ -39,7 +39,11 @@ export function cancelable<T>(promiseOrAsync: (() => Promise<T>) | Promise<T>, o
             } catch (error) {
                 reject(toError(error));
             }
-            return cancelable.then(() => void {}, () => {});
+            try {
+                await cancelable;
+            } catch {
+                // cancel() only waits for the wrapped promise to settle.
+            }
         };
         promise.then(resolve).catch(reject);
     }) as Cancelable<T>;

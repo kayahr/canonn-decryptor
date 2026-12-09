@@ -56,7 +56,7 @@ export class DecryptorInput extends DecryptorNode implements Serializable<Decryp
     /**
      * Sets the input data.
      *
-     * @param input  The input data to set.
+     * @param input - The input data to set.
      */
     public setInput(input: string): void {
         if (input !== this.input) {

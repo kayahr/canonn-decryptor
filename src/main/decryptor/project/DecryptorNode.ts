@@ -60,7 +60,7 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Abstract method decryptor nodes must implement to convert the given input value to an output value.
      *
-     * @param value  The input value.
+     * @param value - The input value.
      * @returns The output value.
      */
     public abstract convert(value: string): string;
@@ -105,7 +105,7 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Sets or removes the parent node.
      *
-     * @param parent  The parent node to set or remove.
+     * @param parent - The parent node to set or remove.
      */
     protected setParent(parent: DecryptorNode | null): void {
         if (parent !== this.parent) {
@@ -117,7 +117,7 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Adds the specified output to this node.
      *
-     * @param output  The output to add.
+     * @param output - The output to add.
      */
     public addOutput(output: DecryptorOutput): void {
         output.remove();
@@ -130,7 +130,7 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Adds the specified outputs to this node.
      *
-     * @param outputs  The outputs to add.
+     * @param outputs - The outputs to add.
      */
     public addOutputs(outputs: DecryptorOutput[]): void {
         for (const output of outputs) {
@@ -141,7 +141,7 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Removes the specified output from this node.
      *
-     * @param output  The output to remove.
+     * @param output - The output to remove.
      * @throws IllegalArgumentError  When output was not found.
      */
     public removeOutput(output: DecryptorOutput): void {
@@ -158,8 +158,8 @@ export abstract class DecryptorNode implements Serializable<DecryptorNodeJSON> {
     /**
      * Inserts the specified output before the given reference output.
      *
-     * @param output     The output to insert.
-     * @param reference  The reference output in front of which the new output is inserted.
+     * @param output    - The output to insert.
+     * @param reference - The reference output in front of which the new output is inserted.
      * @throws IllegalArgumentError  When reference output was not found.
      */
     public insertOutput(output: DecryptorOutput, reference: DecryptorOutput): void {

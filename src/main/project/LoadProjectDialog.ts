@@ -48,7 +48,7 @@ export class LoadProjectDialog extends Dialog<string> {
     /**
      * Deletes the project with the given name. A confirmation dialog must be answered by the user first.
      *
-     * @param projectName  The name of the project to delete.
+     * @param projectName - The name of the project to delete.
      */
     public async delete(projectName: string): Promise<void> {
         if (this.projectType == null) {

@@ -39,7 +39,7 @@ export class SelectOptionComponent extends OptionComponent<SelectOption> {
     /**
      * Sets a new option value.
      *
-     * @param value  The new option value to set.
+     * @param value - The new option value to set.
      */
     public set value(value: StringValue) {
         this.option.setValue(this.converter, value.valueOf());

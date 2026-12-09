@@ -72,7 +72,7 @@ export class ProjectService {
     /**
      * Loads the project with the given name.
      *
-     * @param name  The name of the project to load.
+     * @param name - The name of the project to load.
      * @returns The loaded project.
      */
     public load<T extends Project>(type: ProjectStatic<T>, name: string): T {
@@ -89,7 +89,7 @@ export class ProjectService {
     /**
      * Saves the given projects.
      *
-     * @param projects  The projects to save.
+     * @param projects - The projects to save.
      */
     private saveProjects<T extends Project>(type: ProjectStatic<T>, projects: Project[]): void {
         const json = projects.map(project => project.toJSON());
@@ -99,7 +99,7 @@ export class ProjectService {
     /**
      * Deletes the project with the given name.
      *
-     * @param name  The name of the project to delete.
+     * @param name - The name of the project to delete.
      */
     public deleteProject<T extends Project>(type: ProjectStatic<T>, name: string): void {
         const projects = this.loadProjects(type);
@@ -110,7 +110,7 @@ export class ProjectService {
     /**
      * Saves the given project.
      *
-     * @param project  The project to save.
+     * @param project - The project to save.
      */
     public save<T extends Project>(type: ProjectStatic<T>, project: T): void {
         const projects = this.loadProjects(type).filter(existing => existing.getName() !== project.getName());
@@ -122,7 +122,7 @@ export class ProjectService {
     /**
      * Exports the given project into a string.
      *
-     * @param project  The project to export.
+     * @param project - The project to export.
      * @returns The export string.
      */
     public export<T extends Project>(project: T): string {
@@ -132,7 +132,7 @@ export class ProjectService {
     /**
      * Imports a project and returns it.
      *
-     * @param type  The type of project to import.
+     * @param type - The type of project to import.
      * @returns The imported project or null if none.
      */
     public import<T extends Project>(type: ProjectStatic<T>, data: string): T {

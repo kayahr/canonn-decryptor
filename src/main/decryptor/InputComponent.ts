@@ -55,7 +55,7 @@ export class InputComponent {
     /**
      * Sets the input data.
      *
-     * @param value  The input data to set.
+     * @param value - The input data to set.
      */
     public set value(value: string) {
         this.input?.setInput(value);

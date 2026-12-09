@@ -23,7 +23,7 @@ export class Alphabet extends Array<number> {
     /**
      * Creates a new alphabet initialized by the given keyword.
      *
-     * @param keyword  The keyword to initialize the alphabet with.
+     * @param keyword - The keyword to initialize the alphabet with.
      * @returns The created alphabet.
      */
     public static fromKeyword(keyword: string): Alphabet {
@@ -55,8 +55,8 @@ export class Alphabet extends Array<number> {
     /**
      * Swaps the letters of the given indices.
      *
-     * @param a  The first letter index (1-26).
-     * @param b  The second letter index (1-26).
+     * @param a - The first letter index (1-26).
+     * @param b - The second letter index (1-26).
      * @returns This alphabet for method chaining.
      */
     public swap(a: number, b: number): this {
@@ -69,7 +69,7 @@ export class Alphabet extends Array<number> {
     /**
      * Clones the alphabet.
      *
-     * @param dest  Optional destination alphabet. If specified then alphabet is cloned into the specified alphabet.
+     * @param dest - Optional destination alphabet. If specified then alphabet is cloned into the specified alphabet.
      *              If not specified then a new alphabet is created and returned.
      * @returns The cloned alphabet.
      */
@@ -108,7 +108,7 @@ export class Alphabet extends Array<number> {
     /**
      * Trims the alphabet to the given length. The rest of the alphabet is filled with the remaining letters.
      *
-     * @param len  The length to trim the alphabet to.
+     * @param len - The length to trim the alphabet to.
      * @returns This alphabet for method chaining.
      */
     public trim(len: number): this {

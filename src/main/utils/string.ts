@@ -128,7 +128,7 @@ const diacriticsMap = Object.keys(diacritics).reduce((map, base) => {
 /**
  * Replaces all diacritics in the given string with ASCII
  *
- * @param s  The string in which to replace all diacritics with ASCII.
+ * @param s - The string in which to replace all diacritics with ASCII.
  * @returns The string with all diacritics replaced with ASCII.
  */
 export function diacriticsToAscii(s: string): string {
@@ -138,7 +138,7 @@ export function diacriticsToAscii(s: string): string {
 /**
  * Escapes a string so it can be safely used within a regular expression.
  *
- * @param s  The string to escape.
+ * @param s - The string to escape.
  * @returns The escaped string.
  */
 export function escapeRegExp(s: string): string {
@@ -148,7 +148,7 @@ export function escapeRegExp(s: string): string {
 /**
  * Converts a string to a byte array containing UTF-8 encoded data.
  *
- * @param s  The string to convert (In JavaScript Unicode encoding).
+ * @param s - The string to convert (In JavaScript Unicode encoding).
  * @returns The string as bytes in UTF-8 encoding.
  */
 export function toByteArray(s: string): Uint8Array {
@@ -172,9 +172,9 @@ export function toByteArray(s: string): Uint8Array {
 /**
  * Converts a UTF-8 encoded byte array into a standard JavaScript Unicode string.
  *
- * @param bytes   The UTF-8 encoded byte array.
- * @param index   Optional start index in the bytes array.
- * @param length  Optional number of bytes to read.
+ * @param bytes  - The UTF-8 encoded byte array.
+ * @param index  - Optional start index in the bytes array.
+ * @param length - Optional number of bytes to read.
  * @returns The JavaScript Unicode string.
  */
 export function fromByteArray(bytes: ArrayLike<number>, index = 0, length: number = bytes.length - index): string {

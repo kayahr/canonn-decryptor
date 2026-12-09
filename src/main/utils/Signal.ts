@@ -22,7 +22,7 @@ export interface VoidSignalEmitter extends SignalEmitter<void> {
 /**
  * Internally used container for a signal handler function bound to an object.
  *
- * @param <T>  The signal payload type.
+ * @param <T> - The signal payload type.
  */
 class Slot<T> {
     private readonly func: (data: T) => void;
@@ -75,7 +75,7 @@ export interface Observable<T> {
  * interface so a signal can be used as a faster alternative to Angular's event emitters and can cooperate to some
  * degree with RxJS.
  *
- * @param <T>  The signal payload type.
+ * @param <T> - The signal payload type.
  */
 export class Signal<T = void, R = any> implements Observable<T> {
     /** The list of registered signal listeners (slots). Entries may be null if deleted. */
@@ -97,12 +97,12 @@ export class Signal<T = void, R = any> implements Observable<T> {
      * Creates a new signal initialized by the given init callback and de-initialized by the optionally given
      * done callback.
      *
-     * @param onInit  Callback called when first slot is connected to signal. This callback is responsible to
-     *                connect the signal with the actual signal emitter which must call the passed emit function
-     *                to emit the signal. The callback can optionally return a value which is passed to the
-     *                `onDone` callback when specified.
-     * @param onDone  Optional callback called after last slot has been disconnected from the signal. The returned
-     *                result of the `onInit` callback is passed as one and only parameter.
+     * @param onInit - Callback called when first slot is connected to signal. This callback is responsible to
+     *                 connect the signal with the actual signal emitter which must call the passed emit function
+     *                 to emit the signal. The callback can optionally return a value which is passed to the
+     *                 `onDone` callback when specified.
+     * @param onDone - Optional callback called after last slot has been disconnected from the signal. The returned
+     *                 result of the `onInit` callback is passed as one and only parameter.
      */
     public constructor(onInit: (emit: (arg: T) => void) => R, onDone: ((initResult: R) => void) | null = null) {
         this.onInit = onInit;
