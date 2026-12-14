@@ -55,7 +55,7 @@
     "typescript": "7.0.2"
   },
   "dependencies": {
-    "@angular/common": "^22.3.2",
+    "@angular/common": "^22.3.3",
     "@angular/compiler": "^22.3.2",
     "@angular/core": "^22.3.2",
     "@angular/forms": "^22.3.2",
